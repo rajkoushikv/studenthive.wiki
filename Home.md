@@ -45,14 +45,21 @@ All developers were involved in various aspects of the project, including but no
 
 # CS691 - Spring 2024 Deliverables
 
+## Team working agreement
+
+- [Team Working Agreement](https://github.com/rajkoushikv/studenthive/blob/main/Resources/Team%20Working%20Agreement.pdf)
+
+
 ## Sprint 0 
-### Presentations (Sprint Reviews)
+### Presentations (Video and Slides)
 
 - **Deliverable 1**
     - [Deliverable 1 Presentation Video](https://youtu.be/-Udkoxh833s)
     - [Deliverable 1 Presentation Slide](https://github.com/rajkoushikv/studenthive/blob/main/Resources/STUDENT%20HIVE.pdf)
 
-### Team working agreement
+## Sprint 1
+### Presentations (Video and Slides)
 
-- [Team Working Agreement](https://github.com/rajkoushikv/studenthive/blob/main/Resources/Team%20Working%20Agreement.pdf)
 
+## Sprint 2
+### Presentations (Video and Slides)
