@@ -52,12 +52,6 @@ All developers were involved in various aspects of the project, including but no
     - [Deliverable 1 Presentation Video](#)
     - [Deliverable 1 Presentation Slide](https://github.com/rajkoushikv/studenthive/blob/main/Resources/STUDENT%20HIVE.pdf)
 
-### Sprint Burndown Charts and Completed Tasks
-
-- **Sprint 1 Completed Tasks**
-    - [Sprint 1 Burndown Chart](#)
-    - [Completed Tasks Report](#)
-
 ### Team working agreement
 
 - [Team Working Agreement](https://github.com/rajkoushikv/studenthive/blob/main/Resources/Team%20Working%20Agreement.pdf)
