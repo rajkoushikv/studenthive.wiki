@@ -54,7 +54,7 @@ All developers were involved in various aspects of the project, including but no
 ### Presentations (Video and Slides)
 
 - **Deliverable 1**
-    - [Deliverable 1 Presentation Video](https://youtu.be/-Udkoxh833s)
+    - [Deliverable 1 Presentation Video](https://youtu.be/X-hrbfJIkwg)
     - [Deliverable 1 Presentation Slide](https://github.com/rajkoushikv/studenthive/blob/main/Resources/STUDENT%20HIVE.pdf)
 
 ## Sprint 1
