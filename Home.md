@@ -60,10 +60,14 @@ All developers were involved in various aspects of the project, including but no
 ## Sprint 1
 ### Presentations (Video and Slides)
 
-- **Deliverable 1**
+- **Deliverable 2**
     - [Deliverable 2 Presentation Video](https://youtu.be/rRs3GBEP7GY)
     - [Deliverable 2 Presentation Slide](https://github.com/rajkoushikv/studenthive/blob/main/Resources/STUDENT%20HIVE_2.pdf)
 
 
-## Sprint 3
+## Sprint 2
 ### Presentations (Video and Slides)
+
+- **Deliverable 3**
+    - [Deliverable 3 Presentation Video](#)
+    - [Deliverable 3 Presentation Slide](#)
