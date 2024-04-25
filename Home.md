@@ -76,7 +76,7 @@ All developers were involved in various aspects of the project, including but no
 ### Presentations (Video and Slides)
 
 - **Deliverable 4**
-    - [Deliverable 4 Presentation Video](#)
+    - [Deliverable 4 Presentation Video](https://youtu.be/tAPjzieW92E)
     - [Deliverable 4 Presentation Slide](#)
     - [Deliverable 4 Technical Paper](#)
     - [Deliverable 4 Deployment Manual](#)
