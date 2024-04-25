@@ -71,3 +71,12 @@ All developers were involved in various aspects of the project, including but no
 - **Deliverable 3**
     - [Deliverable 3 Presentation Video](https://youtu.be/JDJJ2SUm30s)
     - [Deliverable 3 Presentation Slide](https://github.com/rajkoushikv/studenthive/blob/main/Resources/STUDENTHIVE%20-%20Sprint%203.pdf)
+
+## Sprint 3
+### Presentations (Video and Slides)
+
+- **Deliverable 4**
+    - [Deliverable 4 Presentation Video](#)
+    - [Deliverable 4 Presentation Slide](#)
+    - [Deliverable 4 Technical Paper](#)
+    - [Deliverable 4 Deployment Manual](#)
