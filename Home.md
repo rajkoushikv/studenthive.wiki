@@ -77,5 +77,5 @@ All developers were involved in various aspects of the project, including but no
 
 - **Deliverable 4**
     - [Deliverable 4 Presentation Video](https://youtu.be/tAPjzieW92E)
-    - [Deliverable 4 Presentation Slide](https://github.com/rajkoushikv/studenthive/blob/main/Resources/STUDENTHIVE%20-%20Sprint%204.pdf)
-    - [Deliverable 4 Deployment Manual](#)
+    - [Deliverable 4 Presentation Slide](httpshttps://github.com/rajkoushikv/studenthive/blob/main/Resources/DeploymentManual_StudentHive.md://github.com/rajkoushikv/studenthive/blob/main/Resources/STUDENTHIVE%20-%20Sprint%204.pdf)
+    - [Deliverable 4 Deployment Manual]()
